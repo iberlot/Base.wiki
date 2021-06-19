@@ -2,16 +2,16 @@ El proyecto es una suerte de modelo básico para la creación de proyectos gráf
 
 ## Pasos diseño programación avanzada
 
-0 - Leer el enunciado y marcar en el texto los distintos elementos.
-1 - Realizar el diagrama de clases.
-2 - Listar las funcionalidades básicas.
-3 - Realizar una lista de las ventanas.
-4 - Diagramar un papel las ventanas con sus elementos.
-5 - Listar de cada ventana que se necesitan para mostrar la información requerida (arrayList con datos, variables, etc...).
-6 - Armar el esqueleto del proyecto con todos los paquetes.
-7 - Crear los archivos mínimos requeridos por el sistema: una vista, un evento y un controlador por cada pantalla, una clase principal, las clases del modelo, un DAO por cada clase del modelo, un main.
-8 - Armar gráficamente todas las ventanas del proyecto (dejar todos los nombres puestos por el diseñador al principio, luego con botón secundario/refactor/rename se van cambiando por nombres más explicativos.)
-9 - Decidir si se va a seguir con la creación de los daos o con la lógica del programa, en cualquiera de los casos, una vez iniciado seguir hasta terminarlo.
+1. Leer el enunciado y marcar en el texto los distintos elementos.
+1. Realizar el diagrama de clases.
+1. Listar las funcionalidades básicas.
+1. Realizar una lista de las ventanas.
+1. Diagramar un papel las ventanas con sus elementos.
+1. Listar de cada ventana que se necesitan para mostrar la información requerida (arrayList con datos, variables, etc...).
+1. Armar el esqueleto del proyecto con todos los paquetes.
+1. Crear los archivos mínimos requeridos por el sistema: una vista, un evento y un controlador por cada pantalla, una clase principal, las clases del modelo, un DAO por cada clase del modelo, un main.
+1. Armar gráficamente todas las ventanas del proyecto (dejar todos los nombres puestos por el diseñador al principio, luego con botón secundario/refactor/rename se van cambiando por nombres más explicativos.)
+1. Decidir si se va a seguir con la creación de los daos o con la lógica del programa, en cualquiera de los casos, una vez iniciado seguir hasta terminarlo.
 
 ## Procedimiento Factory daos
 
